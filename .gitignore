@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+YouTube Downloads/
+.download-archive.txt
+*.part
+*.ytdl
+.DS_Store
